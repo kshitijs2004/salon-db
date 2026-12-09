@@ -23,7 +23,7 @@ A Bash script that lets customers book salon appointments from the command line.
 
 ## Database
 
-The script connects to a PostgreSQL database named `salon` as the user `freecodecamp`. It uses three tables:
+The script connects to a PostgreSQL database named `salon` as the user `kshitijs2004`. It uses three tables:
 
 | Table | Columns |
 |-------|---------|
@@ -64,15 +64,15 @@ INSERT INTO services (name) VALUES ('cut'), ('color'), ('perm'), ('style'), ('tr
 
 - Bash
 - [PostgreSQL](https://www.postgresql.org/download/) with the `psql` client
-- A `salon` database and a `freecodecamp` user with access to it
+- A `salon` database and a `kshitijs2004` user with access to it
 
 ### Setup
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
+   git clone https://github.com/<kshitijs2004>/<fcc--salon-db>.git
+   cd <fcc--salon-db>
    ```
 
 2. Create the database and tables (see the schema above):
